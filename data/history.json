@@ -1,0 +1,23 @@
+[
+  {
+    "date": "2025-10-13",
+    "time": "02:02:51",
+    "direction": "ko_to_en",
+    "total": 10,
+    "score": 4
+  },
+  {
+    "date": "2025-10-13",
+    "time": "02:06:24",
+    "direction": "ko_to_en",
+    "total": 10,
+    "score": 0
+  },
+  {
+    "date": "2025-10-13",
+    "time": "02:06:37",
+    "direction": "ko_to_en",
+    "total": 10,
+    "score": 0
+  }
+]

@@ -1,0 +1,252 @@
+[
+  {
+    "date": "2025-10-13",
+    "time": "02:02:51",
+    "round": 1,
+    "direction": "ko_to_en",
+    "total": 10,
+    "score": 4,
+    "correct_words": [
+      "easy",
+      "scream",
+      "fall",
+      "weight"
+    ],
+    "wrong_words": [
+      "regard",
+      "branch",
+      "pill",
+      "devil",
+      "misunderstand",
+      "quite"
+    ],
+    "answers_detail": [
+      {
+        "word": "regard",
+        "user_answer": "",
+        "correct": false,
+        "direction": "ko_to_en"
+      },
+      {
+        "word": "easy",
+        "user_answer": "easy",
+        "correct": true,
+        "direction": "ko_to_en"
+      },
+      {
+        "word": "branch",
+        "user_answer": "",
+        "correct": false,
+        "direction": "ko_to_en"
+      },
+      {
+        "word": "pill",
+        "user_answer": "",
+        "correct": false,
+        "direction": "ko_to_en"
+      },
+      {
+        "word": "devil",
+        "user_answer": "evil",
+        "correct": false,
+        "direction": "ko_to_en"
+      },
+      {
+        "word": "scream",
+        "user_answer": "scream",
+        "correct": true,
+        "direction": "ko_to_en"
+      },
+      {
+        "word": "fall",
+        "user_answer": "fall",
+        "correct": true,
+        "direction": "ko_to_en"
+      },
+      {
+        "word": "misunderstand",
+        "user_answer": "",
+        "correct": false,
+        "direction": "ko_to_en"
+      },
+      {
+        "word": "quite",
+        "user_answer": "",
+        "correct": false,
+        "direction": "ko_to_en"
+      },
+      {
+        "word": "weight",
+        "user_answer": "weight",
+        "correct": true,
+        "direction": "ko_to_en"
+      }
+    ]
+  },
+  {
+    "date": "2025-10-13",
+    "time": "02:06:24",
+    "round": 5,
+    "direction": "ko_to_en",
+    "total": 10,
+    "score": 0,
+    "correct_words": [],
+    "wrong_words": [
+      "temperature",
+      "ideal",
+      "gesture",
+      "contain",
+      "found",
+      "dish",
+      "casual",
+      "stare",
+      "exciting",
+      "pair"
+    ],
+    "answers_detail": [
+      {
+        "word": "temperature",
+        "user_answer": "",
+        "correct": false,
+        "direction": "ko_to_en"
+      },
+      {
+        "word": "ideal",
+        "user_answer": "",
+        "correct": false,
+        "direction": "ko_to_en"
+      },
+      {
+        "word": "gesture",
+        "user_answer": "",
+        "correct": false,
+        "direction": "ko_to_en"
+      },
+      {
+        "word": "contain",
+        "user_answer": "",
+        "correct": false,
+        "direction": "ko_to_en"
+      },
+      {
+        "word": "found",
+        "user_answer": "",
+        "correct": false,
+        "direction": "ko_to_en"
+      },
+      {
+        "word": "dish",
+        "user_answer": "",
+        "correct": false,
+        "direction": "ko_to_en"
+      },
+      {
+        "word": "casual",
+        "user_answer": "",
+        "correct": false,
+        "direction": "ko_to_en"
+      },
+      {
+        "word": "stare",
+        "user_answer": "",
+        "correct": false,
+        "direction": "ko_to_en"
+      },
+      {
+        "word": "exciting",
+        "user_answer": "",
+        "correct": false,
+        "direction": "ko_to_en"
+      },
+      {
+        "word": "pair",
+        "user_answer": "",
+        "correct": false,
+        "direction": "ko_to_en"
+      }
+    ]
+  },
+  {
+    "date": "2025-10-13",
+    "time": "02:06:37",
+    "round": 6,
+    "direction": "ko_to_en",
+    "total": 10,
+    "score": 0,
+    "correct_words": [],
+    "wrong_words": [
+      "pupil",
+      "dead",
+      "association",
+      "contact",
+      "usually",
+      "urgent",
+      "history",
+      "each",
+      "lab",
+      "sheet"
+    ],
+    "answers_detail": [
+      {
+        "word": "pupil",
+        "user_answer": "",
+        "correct": false,
+        "direction": "ko_to_en"
+      },
+      {
+        "word": "dead",
+        "user_answer": "",
+        "correct": false,
+        "direction": "ko_to_en"
+      },
+      {
+        "word": "association",
+        "user_answer": "",
+        "correct": false,
+        "direction": "ko_to_en"
+      },
+      {
+        "word": "contact",
+        "user_answer": "",
+        "correct": false,
+        "direction": "ko_to_en"
+      },
+      {
+        "word": "usually",
+        "user_answer": "",
+        "correct": false,
+        "direction": "ko_to_en"
+      },
+      {
+        "word": "urgent",
+        "user_answer": "",
+        "correct": false,
+        "direction": "ko_to_en"
+      },
+      {
+        "word": "history",
+        "user_answer": "",
+        "correct": false,
+        "direction": "ko_to_en"
+      },
+      {
+        "word": "each",
+        "user_answer": "",
+        "correct": false,
+        "direction": "ko_to_en"
+      },
+      {
+        "word": "lab",
+        "user_answer": "",
+        "correct": false,
+        "direction": "ko_to_en"
+      },
+      {
+        "word": "sheet",
+        "user_answer": "",
+        "correct": false,
+        "direction": "ko_to_en"
+      }
+    ]
+  }
+]
